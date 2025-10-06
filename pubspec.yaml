@@ -1,0 +1,44 @@
+name: notes_app
+description: A simple notes app using Flutter, Riverpod, Supabase, and Freezed
+publish_to: "none" # set to 'none' to prevent publishing to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_dotenv: ^5.1.1  
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Supabase
+  supabase_flutter: ^2.5.6
+  uuid: ^4.0.0
+
+  # Freezed & JSON
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.9.0
+
+  # Other common packages
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code generation
+  build_runner: ^2.4.7
+  freezed: ^2.4.7
+  json_serializable: ^6.8.0
+
+  # Lints
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+
